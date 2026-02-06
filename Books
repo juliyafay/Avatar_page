@@ -1,0 +1,229 @@
+{
+	"data": {
+		"person": {
+			"uuid": "CqizXXjj",
+			"relations": {
+				"author": {
+					"books": {
+						"cursor": "20",
+						"page": [{
+							"readersCount": 3707,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "tI7eSJbb",
+								"initUuid": "tI7eSJbb",
+								"name": "На берегу Рио-Пьедра села я и заплакала как можно больше слов нужно добавить в это название. Что с нами будет, если мы перестанем стараться !@#$ ID_PLACEHOLDER",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/f4/1b/tI7eSJbb-ipad.jpeg?image_hash=24e98508c409c1a086dcc2204a7451e3",
+									"ratio": 0.65,
+									"backgroundColorHex": "#4C93C3",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо дель Сьеро Амаранто Мочикано Мокачино Латте Морано !@#$ ID_PLACEHOLDER",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}, {
+							"readersCount": 37190000000000000,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "xtsBSW9x",
+								"initUuid": "xtsBSW9x",
+								"name": "Манускрипт, найденный в Акко",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/4b/97/xtsBSW9x-ipad.jpeg?image_hash=1f1a742567b58ee25da615083b9a6590",
+									"ratio": 0.619,
+									"backgroundColorHex": "#FF3C1E",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}, {
+							"readersCount": 3678,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "hBHKvweb",
+								"initUuid": "hBHKvweb",
+								"name": "Ведьма с Портобелло",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/39/82/hBHKvweb-ipad.jpeg?image_hash=b418239332ba6fa6290f025c5e8a2b1a",
+									"ratio": 0.639,
+									"backgroundColorHex": "#B88579",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}, {
+							"readersCount": 3378,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "hQ7VUj3K",
+								"initUuid": "hQ7VUj3K",
+								"name": "Мактуб",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/79/c3/hQ7VUj3K-ipad.jpeg?image_hash=28212084872435dba0338b3091f902d2",
+									"ratio": 0.636,
+									"backgroundColorHex": "#B65CB8",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}, {
+							"readersCount": 2653,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "X0RTlAfQ",
+								"initUuid": "X0RTlAfQ",
+								"name": "Брида",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/90/ec/X0RTlAfQ-ipad.jpeg?image_hash=928b2e2bd306d487e037a9db9b7a9a90",
+									"ratio": 0.633,
+									"backgroundColorHex": "#E08F20",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}, {
+							"readersCount": 2626,
+							"progress": null,
+							"availability": {
+								"ageRestriction": {
+									"value": 16,
+									"name": "16+",
+									"__typename": "ContentAgeRestriction"
+								},
+								"state": {
+									"full": false,
+									"__typename": "Available"
+								},
+								"__typename": "Availability"
+							},
+							"book": {
+								"uuid": "UQWgBgge",
+								"initUuid": "UQWgBgge",
+								"name": "Заир",
+								"editorAnnotation": "",
+								"cover": {
+									"url": "https://api.bookmate.ru/assets/books-covers/e5/07/UQWgBgge-ipad.jpeg?image_hash=3c56bebf0e981de865158b885b85d0b2",
+									"ratio": 0.631,
+									"backgroundColorHex": "#A06C39",
+									"fromShedevrum": false,
+									"__typename": "Cover"
+								},
+								"authors": [{
+									"name": "Пауло Коэльо",
+									"uuid": "CqizXXjj",
+									"__typename": "Person"
+								}],
+								"__typename": "Book"
+							},
+							"__typename": "TextBook"
+						}],
+						"__typename": "TextbookItems"
+					},
+					"__typename": "AuthorRelation"
+				},
+				"__typename": "PersonRelation"
+			},
+			"__typename": "Person"
+		}
+	}
+}
